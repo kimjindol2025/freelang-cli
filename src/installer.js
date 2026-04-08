@@ -47,7 +47,7 @@ function install(name) {
   console.log(`\x1b[36m📦 ${name} 설치 중...\x1b[0m`);
   console.log(`   ${url}`);
 
-  const result = spawnSync('git', ['clone', url, dest, '--depth=1'], { stdio: 'inherit' });
+  const result = spawnSync('git', ['clone', url, dest, '--branch', 'main', '--depth=1'], { stdio: 'inherit' });
   if (result.status !== 0) {
     console.error(`\x1b[31m✕ 설치 실패: ${name}\x1b[0m`);
     process.exit(1);
