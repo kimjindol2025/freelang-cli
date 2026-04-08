@@ -1,0 +1,10 @@
+{
+  "name": "freelang-cli",
+  "version": "1.0.0",
+  "description": "FreeLang 패키지 매니저 — fl install/remove/search/list/info",
+  "bin": {
+    "fl": "./bin/fl.js"
+  },
+  "keywords": ["freelang", "cli", "package-manager"],
+  "license": "MIT"
+}
