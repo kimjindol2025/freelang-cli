@@ -35,6 +35,7 @@
     "http-proxy":   { "repo": "freelang-stdlib-http-proxy",   "description": "HTTP 프록시 미들웨어",                           "category": "server",    "version": "1.0.0" },
     "yargs":        { "repo": "freelang-stdlib-yargs",        "description": "CLI 인수 파싱 (npm yargs 완전 대체)",            "category": "cli",       "version": "1.0.0" },
     "nodemon":      { "repo": "freelang-stdlib-nodemon",      "description": "파일 변경 감시 재시작 (npm nodemon 대체)",       "category": "dev",       "version": "1.0.0" },
-    "ecosystem":    { "repo": "freelang-ecosystem",           "description": "FreeLang StdLib + Plugin System",                "category": "core",      "version": "1.0.0" }
+    "ecosystem":    { "repo": "freelang-ecosystem",           "description": "FreeLang StdLib + Plugin System",                "category": "core",      "version": "1.0.0" },
+    "frontend":     { "repo": "freelang-frontend",            "description": "풀스택 프레임워크 (SPA+SSR+SSG+ISR+HMR+Edge, Next.js급)", "category": "framework", "version": "6.0.0" }
   }
 }
