@@ -5,6 +5,18 @@
   "bin": {
     "fl": "./bin/fl.js"
   },
-  "keywords": ["freelang", "cli", "package-manager"],
-  "license": "MIT"
+  "files": [
+    "bin/",
+    "src/",
+    "registry.json"
+  ],
+  "keywords": ["freelang", "cli", "package-manager", "fl"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://gogs.dclub.kr/kim/freelang-cli.git"
+  },
+  "engines": {
+    "node": ">=14"
+  }
 }
